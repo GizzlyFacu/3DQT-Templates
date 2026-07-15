@@ -1,0 +1,14 @@
+Concluido:
+- Objetos distintos en pantalla
+- Poder controlar su position global con faders en QML
+
+Con esto ya tengo un viewer basico estilo Blender.
+
+Concluido 2:
+- Integracion con UI usando modules
+
+Concluido 3:Master
+- Import/Export modelos (.OBJ)
+- Mejoras UI
+- CommandPattern undo redo
+- Documentación Inicial

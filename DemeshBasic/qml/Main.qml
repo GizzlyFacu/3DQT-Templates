@@ -29,6 +29,7 @@ Window {
             }
         }
         OrbitCameraController {
+	    acceptedButtons: Qt.MiddleButton
             origin: originNode
             camera: cameraNode
         }
