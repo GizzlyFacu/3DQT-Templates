@@ -1,0 +1,25 @@
+site_name: Demesh 3
+site_url: https://mydomain.org/mysite
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: amber
+    accent: amber
+  font:
+    text: Poppins
+  language: en
+  logo: assets/images/logo2.png
+  favicon: assets/images/logo.png
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
