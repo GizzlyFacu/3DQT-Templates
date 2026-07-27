@@ -10,7 +10,6 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Quick Quick3D)
-find_package(assimp REQUIRED)
 qt_standard_project_setup(REQUIRES 6.10)
 
 qt_add_executable(appDemeshBasic
@@ -46,7 +45,6 @@ target_link_libraries(appDemeshBasic
     PRIVATE
     Qt6::Quick
     Qt6::Quick3D
-    assimp::assimp
 )
 
 install(TARGETS appDemeshBasic
