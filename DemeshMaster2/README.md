@@ -1,4 +1,6 @@
-# Demesh 3: MiniEngine
+# Clean Demesh 3: MiniEngine
+
+Contains the last updates from Demesh Engine but without the modifier architecture.
 
 Complete Setup for labs:
 
