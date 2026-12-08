@@ -103,6 +103,35 @@ qmlRegisterSingletonInstance<EditorController>("com.demesh.editors", 1, 0, "Edit
     #endif // EDITORCONTROLLER_H
     
     ```
+### Commands Creation and Usage:
+
+_Is a good practice to capture the actual state of the app(or the required variables) in the constructor for traveling back in time, for example:_
+
+??? note "Adding a Deleted object to the scene"
+    ```cpp title="CommandDeletedObject.h"
+    CommandDeleteObject(SelectionManager* sm= nullptr, ModelManager* mm = nullptr, QUndoCommand* parent = nullptr)
+        : QUndoCommand(parent),m_selectionManager(sm),m_modelManager(mm)
+    {
+	//we save the actual state of the app here
+        m_deletedIndex=m_selectionManager->selectedIndex();
+    }
+	...
+	void undo() override {
+        //adding
+        //We return the object's ownership to the model using std::move
+        m_modelManager->insertItem(m_deletedIndex, std::move(m_modelqt));
+        //We restored the selection so the user could see what they had retrieved.
+        m_selectionManager->setSelectedIndex(m_deletedIndex);
+    }
+	...
+	private:
+    	SelectionManager* m_selectionManager=nullptr;
+    	ModelManager* m_modelManager=nullptr;
+    	//saves
+    	std::unique_ptr<ModelQT> m_modelqt;
+    	int m_deletedIndex;//<---it lives here the entire life of the command uwu
+
+    ```   
 
 ### Usage:
 

@@ -1,14 +1,16 @@
 # SelectionManager
 ### Details
-**
+
+
 - Tracks selected Index
 - This index is from **ModelManager**
-- Used for panels in DemshUI
+- Used for panels in DemeshUI
 - Where does this class is used(FOR WRITING) :*Modules/DemeshUI/editors/panels/SceneHierarchy*
 - Where does this class is used(FOR READING) 
         - *Modules/DemeshUI/editors/panels/SceneHierarchy*
         - *Modules/DemeshUI/editors/panels/PanelProperties*
 - In a future we can Implement a vector of selected objects.
+
 ### Registered as:
 ```C++
 //Core

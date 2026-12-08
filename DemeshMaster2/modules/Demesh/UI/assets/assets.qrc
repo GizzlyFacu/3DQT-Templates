@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/icon">
+        <file>arrow_foward.svg</file>
+        <file>arrow_play.svg</file>
+        <file>close.svg</file>
+        <file>export.svg</file>
+        <file>logofull.svg</file>
+        <file>logopt1.svg</file>
+        <file>logopt2.svg</file>
+        <file>maximize.svg</file>
+        <file>minus.svg</file>
+        <file>plus.svg</file>
+        <file>transform.svg</file>
+        <file>two_arrows.svg</file>
+        <file>cube.svg</file>
+        <file>eye.svg</file>
+    </qresource>
+    <qresource prefix="/fonts">
+        <file>Poppins/Poppins-Regular.ttf</file>
+        <file>Poppins/Poppins-SemiBold.ttf</file>
+    </qresource>
+</RCC>

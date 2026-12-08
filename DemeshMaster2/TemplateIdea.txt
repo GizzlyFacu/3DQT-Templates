@@ -1,0 +1,18 @@
+Title
+
+La idea de este template es poder realizar "Mockups 3D" a una velocidad bastante rapida.
+- Nada de implementacion, unicamente visual y bonito.
+- Debo sacar todo lo que no vaya a usar para que la compilacion vaya a toda madre.
+
+Mockups 3D
+- Debo de hacer 9 mockups, para rellenar el LinkedIn
+- Estaria bueno que pueda compartir en GitHub pero deberia sacar todos los comentarios y cosas extras.
+
+
+Ideas Mockups
+- Turret Health & Diagnostics.
+- Drone Control.
+- Ver 3ero, puede ser cualquiera
+
+otras ideas pendejas:
+- comando de drones kamikaze.
